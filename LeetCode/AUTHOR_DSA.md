@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 26 / 238 (10.9%)
+- **Completed:** 27 / 238 (11.3%)
 
 ---
 
@@ -79,7 +79,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Concatenation of Array
 
 ### 📂 MODULE  3.3: INPLACE ARRAY MODIFICATION
-- [ ] Move Zeroes
+- [x] [Move Zeroes](./Java/Easy/Move Zeroes/)
 - [x] [Remove Duplicates from Sorted Array](./Java/Easy/26. Remove Duplicates from Sorted Array/)
 - [x] [Remove Element](./Java/Easy/27. Remove Element/)
 - [ ] Remove Duplicates II

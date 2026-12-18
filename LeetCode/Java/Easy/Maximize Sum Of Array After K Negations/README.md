@@ -1,6 +1,6 @@
 # 📝 Maximize Sum Of Array After K Negations (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations)
+🔗 [Problem Link](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
